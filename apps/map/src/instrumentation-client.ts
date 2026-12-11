@@ -19,7 +19,7 @@ function environmentFromHostname(hostname: string): string {
 
 if (env.NEXT_PUBLIC_POSTHOG_KEY) {
   posthog.init(env.NEXT_PUBLIC_POSTHOG_KEY, {
-    api_host: "https://us.i.posthog.com",
+    api_host: "https://paduebce.f3nation.com",
 
     // PostHog's current recommended Next.js setup. Without this, capture_pageview
     // falls back to its legacy default (true), which only fires a pageview on
@@ -27,7 +27,7 @@ if (env.NEXT_PUBLIC_POSTHOG_KEY) {
     // every subsequent client-side transition would produce no pageview event
     // at all. "2025-05-24" switches capture_pageview to "history_change",
     // which correctly fires on client-side navigations too.
-    defaults: "2025-05-24",
+    defaults: "2026-08-30",
 
     // Error tracking: autocapture unhandled exceptions / unhandled promise
     // rejections as $exception events.

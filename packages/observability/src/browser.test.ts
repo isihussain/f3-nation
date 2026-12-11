@@ -141,6 +141,8 @@ describe("initErrorReporting", () => {
       Record<string, unknown>,
     ];
     expect(key).toBe("phc_test");
+    expect(options.api_host).toBe("https://paduebce.f3nation.com");
+    expect(options.defaults).toBe("2026-08-30");
     expect(options).toMatchObject({
       capture_exceptions: true,
       autocapture: false,
